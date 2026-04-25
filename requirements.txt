@@ -1,0 +1,18 @@
+# Core AI / LLM
+groq
+
+# Agent Workflow
+langgraph
+
+# Frontend UI
+streamlit
+
+# Environment Variables
+python-dotenv
+
+# HTTP Requests (Search Tool / APIs)
+requests
+
+# Optional Utilities
+pydantic
+typing-extensions
